@@ -7,7 +7,7 @@
 
 
 ## Application Architecture
-VirtualLibrary utilizes a Razor Pages viewport and ASP.NET 6. The database was constructed with Microsoft's SQL Server.
+VirtualLibrary utilizes a Razor Pages viewport and ASP.NET 6 coded in C#. The database was constructed with Microsoft's SQL Server.
 
 ## Getting Started
 
