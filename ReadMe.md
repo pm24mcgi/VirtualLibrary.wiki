@@ -1,47 +1,45 @@
 # Welcome to the VirtualLibrary wiki!
 
-Download [Visual Studio 2022](https://visualstudio.microsoft.com/)
+## To use this application
 
-Once installed, open Visual Studio and select "Clone a repository"
+1. Download [Visual Studio 2022](https://visualstudio.microsoft.com/). Once installed, open Visual Studio and select "Clone a repository"
 
 ***
 
 ![Screenshot_1](https://user-images.githubusercontent.com/99216796/193136853-4bda80c7-636a-4b25-a292-a46c950a2d64.png)
 
 ***
-Copy and paste the following repo URL into the "Repository location" field then select "Clone": https://github.com/pm24mcgi/VirtualLibrary.git
+2. Copy and paste the following repo URL into the "Repository location" field then select "Clone": https://github.com/pm24mcgi/VirtualLibrary.git
 ***
 
 ![Screenshot_2](https://user-images.githubusercontent.com/99216796/193137320-36ebf2b4-48a1-4f12-a598-7d2ebaf3860c.png)
 
 ***
-Once the project has opened and pulled down this repo from GitHub, navigate to microsoft.com and download the Developer version of [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads).
+3. Once the project has opened and pulled down this repo from GitHub, navigate to microsoft.com and download the Developer version of [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads).
 ***
 
 ![Screenshot_3](https://user-images.githubusercontent.com/99216796/193137923-36b5eef8-5064-47f8-acd1-a0585a45ec68.png)
 
 ***
-Finally, in order to interact with Microsoft SQL Server, we will need to downloads Microsoft's ORM, [SQL Server Management Studio(SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16).
-
-Click the following link for the latest version:
+4. Finally, in order to interact with Microsoft SQL Server, we will need to downloads Microsoft's ORM, [SQL Server Management Studio(SSMS)](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16). Click the following link for the latest version:
 ***
 
 ![image](https://user-images.githubusercontent.com/99216796/193138401-8cbd2f80-8489-471e-bde7-4cc1af648dd0.png)
 
 ***
-Once all programs have been installed, navigate back to the Visual Studio project solution and launch the application with debugging by selecting the filled in play button:
+5. Once all programs have been installed, navigate back to the Visual Studio project solution and launch the application with debugging by selecting the filled in play button:
 ***
 
 ![Screenshot_4](https://user-images.githubusercontent.com/99216796/193138796-eeebc02f-ab9b-4d66-806b-7db517bb04bd.png)
 
 ***
-The application will launch via local host on the port defined in your launchSettings.json file
+6. The application will launch via local host on the port defined in your launchSettings.json file
 ***
 
 ![Screenshot_5](https://user-images.githubusercontent.com/99216796/193140212-3fcf5b45-2956-4736-8cbd-14cb15e11f9b.png)
 
 ***
-The code base has automatically seeded 500 random books and two user profiles with separate role permissions.
+7. The code base has automatically seeded 500 random books and two user profiles with separate role permissions.
 
 User
  - username: user@vl.com
