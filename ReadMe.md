@@ -1,6 +1,5 @@
 # Welcome to the VirtualLibrary wiki!
 
-
 Download [Visual Studio 2022](https://visualstudio.microsoft.com/)
 
 Once installed, open Visual Studio and select "Clone a repository"
@@ -34,6 +33,28 @@ Once all programs have been installed, navigate back to the Visual Studio projec
 ***
 
 ![Screenshot_4](https://user-images.githubusercontent.com/99216796/193138796-eeebc02f-ab9b-4d66-806b-7db517bb04bd.png)
+
+***
+The application will launch via local host on the port defined in your launchSettings.json file
+***
+
+![Screenshot_5](https://user-images.githubusercontent.com/99216796/193140212-3fcf5b45-2956-4736-8cbd-14cb15e11f9b.png)
+
+***
+The code base has automatically seeded 500 random books and two user profiles with separate role permissions.
+
+User
+ - username: user@vl.com
+ - password: Password@123
+
+Librarian
+ - username: librarian@vl.com
+ - password: Password@123
+
+Please use either to access the system and login, or register an account of your own.
+***
+
+
 
 
 
