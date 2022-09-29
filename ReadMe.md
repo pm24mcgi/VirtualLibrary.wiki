@@ -1,6 +1,12 @@
 # Welcome to the VirtualLibrary wiki!
 
-## To use this application
+## Technologies Used
+
+
+## Application Architecture
+
+
+## Getting Started
 
 1. Download [Visual Studio 2022](https://visualstudio.microsoft.com/). Once installed, open Visual Studio and select "Clone a repository"
 
@@ -61,7 +67,10 @@ Please use either to access the system and login, or register an account of your
 ## Library
 ![Screenshot_8](https://user-images.githubusercontent.com/99216796/193142283-b9d6ef14-1fbf-467f-9c6d-2a130f60b556.png)
 
-
+## Contact
+[View my GitHub](https://github.com/pm24mcgi) |
+[Connect on LinkedIn](https://www.linkedin.com/in/patrickmcginn-1358b76b/) |
+[Personal Portfolio Site](https://www.pmmcginn.com/)
 
 
 
